@@ -1,0 +1,1011 @@
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 300vh;
+    width: 100%;
+    background-color: rgb(255 185 0 / 9%);
+    font-family: "Poppins", sans-serif
+}
+
+.main-container {
+    height: 100%;
+    width: 100%;
+    overflow: visible;
+}
+
+.main {
+    width: 100%;
+    height: 100%;
+}
+
+.navbar {
+    z-index: 9999;
+    top: 0px !important;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    position: sticky;
+    align-items: center;
+    background-color: white;
+    justify-content: space-evenly;
+    padding: 20px 40px;
+}
+
+.navbar .logo-div a {
+    list-style: none;
+    text-decoration: none;
+    color: rgb(255 179 0);
+}
+
+.links-div {
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.links-div a {
+    width: 100px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.links-div a:hover {
+    height: 28px;
+    width: 100px;
+    display: flex;
+    color: white;
+    align-items: center;
+    border-radius: 10px;
+    justify-content: center;
+    background-color: rgb(255 179 0);
+}
+
+.links-div a {
+    color: black;
+    list-style: none;
+    text-decoration: none;
+}
+
+.text-btn-div {
+    gap: 10px;
+    display: flex;
+    align-items: center;
+
+}
+
+.text-btn-div button {
+    height: 30px;
+    width: 100px;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    background-color: rgb(255 179 0);
+}
+
+.body-div {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.text-h2-p-btn {
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.include {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-text-h2-p-btn {
+    gap: 10px;
+    width: 80%;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.main-text-h2-p-btn h2 i {
+    color: rgb(255 179 0);
+}
+
+.main-text-h2-p-btn h2 {
+    font-size: 60px
+}
+
+.main-text-h2-p-btn button {
+    height: 30px;
+    width: 100px;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    background-color: rgb(255 179 0);
+    transition: transform 0.3s ease;
+}
+
+.main-text-h2-p-btn button:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.ice-cream-div {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.ice-cream-div img {
+    width: 100%;
+    height: 80vh;
+}
+
+.main-choose {
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    background-color: white;
+    align-items: center;
+}
+
+.why-choose {
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.why-choose-sweets {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.why-choose-sweets p{
+  font-size: 15px ;
+  color: #333;
+}
+
+.card {
+    gap: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+
+.cards {
+    gap: 5px;
+    width: 25%;
+    height: 20vh;
+    padding: 10px;
+    display: flex;
+    border-radius: 10px;
+    flex-direction: column;
+    justify-content: center;
+    background-color: white;
+    box-shadow: 0px 0px 10px 2px rgb(229, 229, 229);
+    transition: transform 0.5s ease;
+}
+
+.cards p{
+  font-size: 14px ;
+  color: #333;
+}
+.cards:hover {
+    transform: scale(1.09);
+}
+
+.card-img-div {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(255 179 0);
+}
+
+.card-img-div i {
+    color: white;
+    font-size: 22px;
+}
+
+.icecream-glass {
+    height: 70vh;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icecream-glass img {
+    height: 60vh;
+    width: 100%;
+}
+
+.about-prnt {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    padding: 70px;
+    background: linear-gradient(180deg, #fff9f0, #fdf3e6);
+}
+
+.about-Sweet-bite {
+    width: 60%;
+    height: 92vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-sweete-img {
+    width: 40%;
+    height: 92vh;
+}
+
+.about-sweete-img img {
+    height: 80vh;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.pera1 {
+    padding: 5px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #2e2d2d;
+}
+
+.pera2 {
+    padding: 20px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #2e2d2d;
+}
+
+.h2 {
+    padding: 10px 20px;
+}
+
+.cardss {
+    width: 100%;
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card1 {
+    width: 25%;
+    height: 20vh;
+    background-color: #fff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.card1:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.card1 i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #e4a343;
+    font-size: 25px;
+    background-color: #f0f0f0;
+    border-radius: 50%;
+}
+
+.cardpera {
+    font-size: 14px;
+    color: #616161;
+}
+
+.card1 h2 {
+    font-weight: 600;
+}
+
+.user {
+    width: 25% !important;
+    height: 7vh;
+    border-radius: 50% !important;
+}
+
+.btns {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.btns button {
+    width: 100px;
+    height: 32px;
+    color: #fff;
+    background-color: #fab349;
+    border: none;
+    border-radius: 20px;
+    font-size: 13px;
+    transition: transform 0.3s ease;
+}
+
+.btns button:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.delicoin-menu {
+    width: 100%;
+    height: 90vh;
+    margin-top: 40px;
+}
+
+.slider-text {
+    width: 100%;
+    height: 13vh;
+    text-align: center;
+    color: #272727;
+}
+
+.slider-card1 {
+    width: 29%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.img {
+    width: 100%;
+    height: 40vh;
+}
+
+.img img {
+    width: 100%;
+    height: 40vh;
+    object-fit: cover;
+    object-position: top;
+    border-bottom-right-radius: 40px;
+}
+
+.texts {
+    width: 100%;
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+}
+
+.texts p {
+    font-size: 13px;
+    color: #2e2d2d;
+}
+
+.texts button {
+    width: 160px;
+    height: 32px;
+    color: #fff;
+    background-color: #e6a13b;
+    border: none;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.texts button:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.slider-card-prnt {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.feature-ul {
+    display: flex;
+    align-items: center;
+    padding: 60px;
+}
+
+.Featured-dessert {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+}
+
+.feature-ul ul {
+    width: 40%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.feature-ul ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    list-style: none;
+    height: 30px;
+    width: 100px;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+}
+
+.feature-ul ul li:hover {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    list-style: none;
+    height: 30px;
+    width: 100px;
+    border-radius: 10px;
+    background-color: chocolate;
+    color: white;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.images {
+    padding: 60px;
+    height: 100vh;
+    width: 100%;
+    gap: 20px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+.bg-box1 {
+    background-image: url("https://thumbs.dreamstime.com/b/ice-cream-cone-pink-splash-creamy-texture-appetizing-topped-white-surrounded-vibrant-creating-playful-refreshing-369386844.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.bg-box2 {
+    background-image: url("https://sugargeekshow.com/wp-content/uploads/2023/10/easy_chocolate_cake_slice.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.bg-box3 {
+    background-image: url("https://i.ytimg.com/vi/I8kjY2HyoJc/maxresdefault.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+
+}
+
+.bg-box4 {
+    background-image: url("https://thumbs.dreamstime.com/b/refreshing-mango-juice-splash-cubes-mint-glass-photography-close-up-captures-vibrant-essence-beverage-image-showcases-369010074.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.bg-box5 {
+    background-image: url("https://www.allrecipes.com/thmb/SI6dn__pfJb9G5eBpYAqkyGCLxQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/50050-five-minute-ice-cream-DDMFS-4x3-076-fbf49ca6248e4dceb3f43a4f02823dd9.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.bg-box6 {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUI4CNO8u1DGvVKaNpzz_fXbaU3xaVw0T7og&s");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.text {
+    margin-top: 1px;
+    height: 40vh;
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.bg-box1:hover .text,
+.bg-box2:hover .text,
+.bg-box3:hover .text,
+.bg-box4:hover .text,
+.bg-box5:hover .text,
+.bg-box6:hover .text {
+    opacity: 1;
+}
+
+.Testimonials {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+.what-see {
+    display: flex;
+    padding: 60px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Lorem-Cards {
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.Lorem-Card {
+    width: 27%;
+    padding: 10px;
+    height: 30vh;
+    background-color: white;
+    box-shadow: 0px 0px 5px 2px #eeecec;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 18px;
+    border-radius: 10px;
+
+}
+
+.Lorem-Card p {
+    color: rgb(66, 66, 66);
+    font-size: 14px;
+}
+
+.img-text {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 200px;
+    height: 40px;
+}
+
+.img-text img {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.h3-p {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.h3-p h4 {
+    font-size: 14px;
+}
+
+.h3-p p {
+    font-size: 13px;
+    color: rgb(66, 66, 66);
+}
+
+.parent-forms {
+    width: 100%;
+    height: 80vh !important;
+    display: flex;
+    justify-content: center;
+}
+
+.conatct {
+    width: 45%;
+    height: 80vh;
+    padding: 20px 30px;
+}
+
+.form {
+    width: 45%;
+    height: 80vh;
+    background-color: blue;
+}
+
+.cafa {
+    display: flex;
+    gap: 10px;
+    font-size: 17px;
+    align-items: center;
+}
+
+.cafa i {
+    font-size: 23px;
+    color: #e4a343;
+    padding: 7px;
+}
+
+.users {
+    width: 10% !important;
+    height: 6vh;
+    border-radius: 7px;
+    justify-content: center;
+}
+
+.cafa p {
+    gap: 10px;
+    font-size: 14px;
+    color: #414040;
+}
+
+.parent-forms {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    /* justify-content: space-around; */
+    align-items: center;
+    gap: 10px;
+    background-color: #fff;
+}
+
+.contact {
+    width: 35%;
+    height: 70vh;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.form {
+    width: 55%;
+    height: 70vh;
+    background-color: #fff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: none !important;
+}
+
+.form-group label {
+    font-size: 14px;
+    color: #333333;
+}
+
+.form form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.form h2 {
+    grid-column: span 2;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group:nth-child(1),
+.form-group:nth-child(2),
+.form-group:nth-child(3) {
+    grid-column: span 1;
+}
+
+.form-group:nth-child(4) {
+    grid-column: span 2;
+}
+
+.form-group input {
+    width: 100% !important;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ebeaea;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    height: 150px;
+}
+
+.form-group:nth-child(5) {
+    grid-column: span 2;
+}
+
+.form-groups button {
+    width: 125px;
+    height: 40px;
+    color: white;
+    background-color: inherit;
+    border: none;
+    color: #e6a13b;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 1px solid #d8d7d7;
+    border-radius: 2px;
+}
+
+.form-groups {
+    margin-top: 20px;
+}
+
+.form-group button i {
+    color: #fab349;
+
+}
+
+.form-groups button:hover {
+    transform: scale(1.1);
+    background-color: #e4a343;
+    color: #eeeded;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #e4a343;
+}
+
+
+
+.footer {
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    gap: 30px;
+}
+
+.iconsss {
+    display: flex;
+
+}
+
+.icons-text {
+    margin-top: 5%;
+}
+
+.iconsss i {
+    color: #e4a343;
+    padding: 20x 20px;
+    font-size: 20px;
+    margin: 7px;
+    border-radius: 10px;
+
+}
+
+.icons-text p {
+    font-size: 14px;
+    color: #3b3b3b;
+    padding: 10px;
+}
+
+.icons-text h3 {
+    color: #fab349;
+    font-size: 25px;
+}
+
+.icons-text ul li {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    color: #3b3b3b;
+font-size: 14px !important;
+}
+
+.footercafa i {
+    color: #e4a343;
+    background-color: none;
+    font-size: 18px;
+}
+
+.copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    color: #333;
+    font-size: 17px;
+}
+
+.map {
+    width: 100%;
+    height: 90vh;
+    padding: 40px;
+}
+
+.map iframe {
+    width: 100%;
+    height: 80vh;
+}
+
+
+/* medai Quiry */
+
+@media only screen and (max-width: 600px) {
+
+  html, body {
+    overflow-x: hidden;
+  }
+
+  .navbar,
+  .main-container,
+  .main {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .main {
+    flex-direction: column;
+  }
+
+  * {
+    max-width: 100% !important;
+  }
+.navbar{
+  width: 100%;
+  padding: 0;
+  position: relative;
+}
+.links-div a{
+  display: none;
+}
+
+  .navbar,.logo-div a{
+    font-size: 20px;
+    display: block;
+    width: 50%;
+  }
+.text-btn-div{
+  font-size: 14px;
+  position: absolute;
+  right: 0;
+  top: 10;
+
+}
+.text-btn-div button{
+  height: 25px;
+  width: 90px;
+  font-size: 13px;
+}
+.main-text-h2-p-btn h2{
+  font-size: 20px;
+  display: block;
+}
+.include {
+  margin-top: 20px;
+  width: 100%;
+  display: block;
+  padding-left: 15px;
+  height: 45vh;
+}
+.main-text-h2-p-btn{
+  display: block;
+}
+.main-text-h2-p-btn p{
+  font-size: 14px;
+  color:#333;
+  margin-top: 10px;
+}
+.text-h2-p-btn {
+  display: block;
+}
+.main-text-h2-p-btn button{
+  height: 27px;
+  width: 95px;
+  margin-top: 10px;
+  font-size: 12px;
+}
+.ice-cream-div img{
+  width: 100%;
+  height: 40vh;
+}
+.ice-cream-div {
+  width: 100%;
+  height: 50%;
+}
+
+.main-choose{
+  width: 100%;
+  height: 100vh;
+  display: block;
+  margin-top: 40px;
+}
+.why-choose-sweets {
+  gap: 5px;
+}
+.why-choose-sweets h2{
+  font-size: 15px;
+}
+.why-choose{
+  display: block;
+  padding-left: 20px;
+}
+.card {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: auto auto ;
+}
+
+.cards{
+  width: 50%;
+}
+.card-img-div i{
+  font-size: 13px;
+  padding: 0;
+}
+.card-img-div{
+  
+}
+
+
+
+}
+
